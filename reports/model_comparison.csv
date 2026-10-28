@@ -1,0 +1,4 @@
+Model,Features,Accuracy,Precision,Recall,F1 Score,ROC-AUC
+Full Model,22,0.805,0.8397,0.8659,0.8526,0.8812
+Without College Tier,21,0.7887,0.8188,0.8675,0.8424,0.8561
+Without College Tier and State,20,0.7887,0.8195,0.8664,0.8423,0.857
