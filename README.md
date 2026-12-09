@@ -2,7 +2,7 @@
 
 An AI-based student placement predictor and skill gap analyzer. Enter a student's academic, skill, and activity details, and the app estimates placement chances, benchmarks key skills, and suggests what to work on first.
 
-<!-- Add a screenshot of the app here, for example: ![App screenshot](docs/screenshot.png) -->
+![App screenshot](docs/Screenshot 2026-11-11 013659.png)
 
 ## Features
 
